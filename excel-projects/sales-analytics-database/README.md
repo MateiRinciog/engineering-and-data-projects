@@ -1,40 +1,104 @@
 # Sales Analytics Database - Excel
 
-This project is an Excel-based sales analytics workbook focused on analyzing sales data, calculating KPIs, and working with structured datasets.
+## Overview
 
-The workbook includes multiple sheets, formulas, lookup functions, KPI calculations, and sales-related analysis.
+This Excel project focuses on sales data analysis using structured tables, formulas, lookup functions, KPI calculations, and dashboard-style reporting.
 
-## Project Objectives
+The workbook contains a sales database, product and customer reference tables, calculated fields, KPI summaries, and chart-based analysis used to evaluate business performance.
 
-- Work with a structured sales database
-- Calculate revenue, discounts, and net revenue
-- Create sales-related KPIs
-- Use Excel formulas such as SUMIFS, COUNTIFS, VLOOKUP, XLOOKUP, IF, and IFS
-- Analyze sales performance by region, category, and salesperson
+## Project Objective
 
-## Key Features
+The main objective of this project was to build a structured sales analytics workbook in Microsoft Excel and practice common business reporting techniques.
 
-- Sales data organization
+The analysis focuses on:
+
+- sales transactions;
+- product information;
+- customer information;
+- revenue and discount calculations;
+- net revenue analysis;
+- regional and category-based performance;
+- salesperson performance;
+- high-value order identification;
+- KPI calculation and reporting.
+
+## Workbook Structure
+
+The workbook contains multiple sheets used for data storage, calculations, and analysis:
+
+- `Sales` - main sales dataset
+- `Products` - product reference table
+- `Customers` - customer reference table
+- `KPIs` - key performance indicator calculations
+- `Dashboard` - summary view and visual analysis
+- `Q1` to `Q6` - exercise or task sheets used during workbook development
+
+## Excel Features Used
+
+- Structured Excel tables
 - Calculated columns
-- KPI calculations
-- Region and category-based analysis
-- Salesperson performance analysis
-- Excel formula practice
-
-## Tools Used
-
-- Microsoft Excel
-- Excel Tables
+- Revenue calculations
+- Discount calculations
+- Net revenue calculations
+- IF and IFS formulas
+- VLOOKUP and XLOOKUP
 - SUMIFS
 - COUNTIFS
-- VLOOKUP / XLOOKUP
-- IF / IFS formulas
-- Pivot Tables and charts
+- Pivot Tables
+- Pivot Charts
+- KPI calculations
+- Dashboard-style reporting
 
-## File
+## Analysis Performed
 
-- `sales-analytics-database.xlsx`
+The workbook includes several types of sales analysis, such as:
+
+- calculating total revenue;
+- calculating discount amount;
+- calculating net revenue after discount;
+- retrieving product name, category, and cost using lookup functions;
+- retrieving customer information from reference tables;
+- classifying orders by value;
+- identifying high-value orders;
+- calculating net revenue by region and category;
+- counting high-value orders by salesperson;
+- analyzing product and category performance;
+- creating summary views using pivot tables and charts.
+
+## Key Metrics
+
+The project tracks important business metrics, including:
+
+- Total Revenue
+- Discount Amount
+- Net Revenue
+- Total Net Revenue by Region
+- Total Net Revenue by Category
+- High Value Orders
+- High Value Order Count by Salesperson
+- Sales by Product
+- Sales by Category
+- Salesperson Performance
+
+## Preview
+
+### KPI Summary
+
+![KPI Summary](screenshots/kpi-summary.png)
+
+### Chart Section
+
+![Chart Section](screenshots/chart-section.png)
+
+### Sales Table
+
+![Sales Table](screenshots/sales-table.png)
+
+## Files
+
+- `sales-analytics-database.xlsx` - Excel workbook
+- `screenshots/` - preview images from the workbook
 
 ## Notes
 
-This project was created as part of my Excel and data analytics learning portfolio.
+This project was created as part of my Excel and data analytics learning portfolio. It demonstrates formula-based analysis, lookup functions, KPI calculations, pivot-based reporting, and dashboard-style analysis in Microsoft Excel.
