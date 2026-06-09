@@ -39,9 +39,9 @@ The project combines technical documentation, handwritten engineering calculatio
 - Handwritten calculations
 - Technical documentation
 
-## File
+## Files
 
-- `rotax-914-thermodynamic-cycle-analysis.pdf`
+- `rotax-914-thermodynamic-cycle-analysis.pdf` - full technical project document
 
 ## Notes
 
