@@ -41,9 +41,9 @@ The data model connects banking transactions and loan activity with branches, cu
 
 ## Dashboard Pages
 
-### Bank Performance Overview
+### Bank Performance
 
-This page provides a general overview of the bank's yearly performance.
+This page provides a general view of the bank's yearly performance.
 
 It includes:
 
@@ -55,9 +55,9 @@ It includes:
 - transaction value by branch;
 - quarter slicers for filtering the analysis.
 
-![Bank Performance Overview](screenshots/bank-performance-overview.png)
+![Bank Performance](screenshots/bank-performance.png)
 
-### Loan Performance Analysis
+### Loan Performance
 
 This page focuses on loan activity and loan distribution.
 
@@ -71,7 +71,7 @@ It includes:
 - loan volume by city;
 - filters for loan status and quarter.
 
-![Loan Performance Analysis](screenshots/loan-performance-analysis.png)
+![Loan Performance](screenshots/loan-performance.png)
 
 ### Financial Comparison
 
@@ -91,7 +91,7 @@ It includes:
 
 ![Financial Comparison](screenshots/financial-comparison.png)
 
-### Interest Revenue Analysis
+### Interest Revenue
 
 This page estimates the revenue generated from loan interest.
 
@@ -104,7 +104,7 @@ It includes:
 - average loan amount;
 - total estimated interest revenue.
 
-![Interest Revenue Analysis](screenshots/interest-revenue-analysis.png)
+![Interest Revenue](screenshots/interest-revenue.png)
 
 ## Key Insights
 
