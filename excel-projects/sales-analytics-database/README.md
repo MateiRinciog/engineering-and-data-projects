@@ -88,7 +88,7 @@ The project tracks important business metrics, including:
 
 ### Chart Section
 
-![Chart Section](screenshots/chart-section.png)
+![Chart Section](screenshots/pivot-analysis.png)
 
 ### Sales Table
 
