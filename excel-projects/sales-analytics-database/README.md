@@ -86,7 +86,7 @@ The project tracks important business metrics, including:
 
 ![KPI Summary](screenshots/kpi-summary.png)
 
-### Chart Section
+### Pivot Analysis
 
 ![Chart Section](screenshots/pivot-analysis.png)
 
