@@ -1,24 +1,38 @@
 # Romanian Olympiads County Navigator - Power BI
 
+## Overview
+
 This Power BI report helps users navigate Romanian Olympiad archive links by county and year.
 
-The project includes an interactive map of Romania and a table containing links to Olympiad archive files for different counties and years.
+The report contains an interactive map of Romania and a table with links to Olympiad archive files available for each county and year.
 
-## Project Objectives
+## Purpose
 
-- Create a Power BI report for navigating Olympiad archive links
-- Organize archive links by county and year
-- Provide an interactive map-based navigation experience
-- Make county-level Olympiad resources easier to access
-- Structure links from multiple years in one report
+This project is designed as a link navigator, not as a traditional analytical dashboard. Its purpose is to make Romanian Olympiad archive links easier to access by organizing them by county and year.
 
-## Key Features
+## Data Source
+
+The data used in this report was collected from the public archive links available on `mate.info.ro`.
+
+The dataset was manually structured inside Power BI using the following fields:
+
+- County
+- Year
+- Archive link
+
+A separate Excel dataset is not included in this repository because the source data was collected directly from the public website and organized inside the Power BI report.
+
+## Report Features
 
 - Interactive map of Romanian counties
 - Table with county, year, and archive link
-- Navigation by county and year
-- Olympiad archive links organized from 2013 to 2026
-- Simple report structure focused on accessibility and navigation
+- County-based navigation
+- Year-based archive access
+- Links organized for the period 2013–2026
+
+## Preview
+
+![County Link Navigator](screenshots/county-link-navigator.png)
 
 ## Tools Used
 
@@ -28,10 +42,11 @@ The project includes an interactive map of Romania and a table containing links 
 - Table visualization
 - Data organization
 
-## File
+## Files
 
-- `romanian-olympiads-county-navigator.pbix`
+- `romanian-olympiads-county-navigator.pbix` - Power BI report file
+- `screenshots/county-link-navigator.png` - report preview image
 
 ## Notes
 
-This project is not mainly an analytical dashboard. Its purpose is to act as a Power BI link navigator for Romanian Olympiad archive files.
+This project focuses on accessibility and navigation. It does not aim to analyze Olympiad results, but to provide a structured way to access archive links by county and year.
