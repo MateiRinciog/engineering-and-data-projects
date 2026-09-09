@@ -19,3 +19,39 @@ A technical aerospace engineering project focused on the intake process, compres
 - Technical calculations
 - Python-based numerical calculations
 - Handwritten engineering work
+
+---
+
+## Aircraft Flight Data Analyzer
+
+A Python-based aerospace engineering project focused on analyzing a complete aircraft flight profile using data processing, atmospheric calculations, flight mechanics, visualization, and automated testing.
+
+The application processes a synthetic flight dataset representing:
+
+**GROUND → CLIMB → CRUISE → DESCENT → GROUND**
+
+### Topics Covered
+
+- Aerospace engineering
+- Flight data analysis
+- Atmospheric calculations
+- Air density
+- Speed of sound
+- Mach number
+- Dynamic pressure
+- Rate of climb and descent
+- Automatic flight phase detection
+- Data validation
+- Data visualization
+- Automated testing with pytest
+- Modular Python project structure
+
+### Technologies
+
+- Python
+- pandas
+- NumPy
+- Matplotlib
+- pytest
+
+[View Aircraft Flight Data Analyzer repository](https://github.com/MateiRinciog/aircraft-flight-data-analyzer)
