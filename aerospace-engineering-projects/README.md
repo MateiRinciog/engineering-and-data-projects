@@ -55,3 +55,39 @@ The application processes a synthetic flight dataset representing:
 - pytest
 
 [View Aircraft Flight Data Analyzer repository](https://github.com/MateiRinciog/aircraft-flight-data-analyzer)
+
+---
+
+## ADS-B Air Traffic Analyzer
+
+A Python-based air traffic analysis project that collects live ADS-B aircraft data from the OpenSky Network API, cleans and validates the data, reconstructs short aircraft trajectories, and calculates flight and movement statistics.
+
+### Topics Covered
+
+- ADS-B surveillance data
+- REST API integration
+- JSON processing
+- Real-time aircraft state vectors
+- Data cleaning and validation
+- Aircraft flight-state classification
+- Multi-snapshot data collection
+- Aircraft trajectory reconstruction
+- Haversine distance calculation
+- Ground velocity estimation
+- Vertical rate estimation
+- pandas `groupby`, `shift`, and `agg`
+- Data visualization
+- Automated testing with pytest
+- Modular Python project structure
+
+### Technologies
+
+- Python
+- pandas
+- NumPy
+- Matplotlib
+- Requests
+- pytest
+- OpenSky Network API
+
+[View ADS-B Air Traffic Analyzer repository](https://github.com/MateiRinciog/adsb-air-traffic-analyzer)
