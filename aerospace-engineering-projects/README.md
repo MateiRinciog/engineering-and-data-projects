@@ -91,3 +91,46 @@ A Python-based air traffic analysis project that collects live ADS-B aircraft da
 - OpenSky Network API
 
 [View ADS-B Air Traffic Analyzer repository](https://github.com/MateiRinciog/adsb-air-traffic-analyzer)
+
+---
+
+## Air Traffic Conflict Detector
+
+A Python-based air traffic conflict detection project that uses live ADS-B aircraft data from the OpenSky Network API to identify potential losses of separation between aircraft.
+
+The system converts geographic positions into a local Cartesian reference frame, calculates relative motion, predicts the Closest Point of Approach (CPA), and evaluates horizontal and vertical separation within a defined look-ahead interval.
+
+### Topics Covered
+
+- Live ADS-B aircraft data
+- OpenSky Network REST API
+- Geographic bounding-box filtering
+- Data cleaning and validation
+- Python dataclasses for aircraft states
+- Equirectangular geographic projection
+- Aircraft velocity decomposition
+- Relative position and relative velocity
+- CPA — Closest Point of Approach
+- TCPA — Time to Closest Point of Approach
+- Horizontal separation monitoring
+- Vertical separation prediction
+- Pairwise aircraft conflict detection
+- Aircraft trajectory prediction
+- Air traffic visualization
+- Conflict trajectory visualization
+- Altitude prediction
+- NumPy vector operations
+- Automated testing with pytest
+- Modular Python project structure
+
+### Technologies
+
+- Python
+- NumPy
+- pandas
+- Matplotlib
+- Requests
+- Pytest
+- OpenSky Network API
+
+[View Air Traffic Conflict Detector repository](https://github.com/MateiRinciog/air-traffic-conflict-detector)
