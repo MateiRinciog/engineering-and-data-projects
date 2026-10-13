@@ -134,3 +134,20 @@ The system converts geographic positions into a local Cartesian reference frame,
 - OpenSky Network API
 
 [View Air Traffic Conflict Detector repository](https://github.com/MateiRinciog/air-traffic-conflict-detector)
+
+---
+
+### Turbofan Performance Surrogate Model
+
+Machine Learning mini-project for predicting turbofan TSFC using Linear Regression and Random Forest Regression.
+
+Key topics:
+- regression
+- feature scaling
+- Random Forest
+- feature importance
+- cross-validation
+- hyperparameter tuning
+- MAE and R² evaluation
+
+[View project](https://github.com/MateiRinciog/turbofan-performance-surrogate-model)
