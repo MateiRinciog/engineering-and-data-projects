@@ -137,17 +137,18 @@ The system converts geographic positions into a local Cartesian reference frame,
 
 ---
 
-### Turbofan Performance Surrogate Model
+## Turbofan Performance Surrogate Model
 
-Machine Learning mini-project for predicting turbofan TSFC using Linear Regression and Random Forest Regression.
+A Machine Learning mini-project for predicting turbofan TSFC using Linear Regression and Random Forest Regression.
 
-Key topics:
-- regression
-- feature scaling
+### Topics Covered
+
+- Regression
+- Feature scaling
 - Random Forest
-- feature importance
-- cross-validation
-- hyperparameter tuning
+- Feature importance
+- Cross-validation
+- Hyperparameter tuning
 - MAE and R² evaluation
 
-[View project](https://github.com/MateiRinciog/turbofan-performance-surrogate-model)
+[View Turbofan Performance Surrogate Model repository](https://github.com/MateiRinciog/turbofan-performance-surrogate-model)
