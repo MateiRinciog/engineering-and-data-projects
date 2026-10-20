@@ -152,3 +152,39 @@ A Machine Learning mini-project for predicting turbofan TSFC using Linear Regres
 - MAE and R² evaluation
 
 [View Turbofan Performance Surrogate Model repository](https://github.com/MateiRinciog/turbofan-performance-surrogate-model)
+
+---
+
+## Radar Aircraft Tracker
+
+A Python-based 2D aircraft radar tracking project that simulates aircraft motion, generates noisy radar measurements, and estimates aircraft position and velocity using a Kalman Filter implemented from scratch.
+
+The system applies a constant-velocity motion model, Gaussian measurement noise, and Kalman prediction and update equations. Tracking performance is evaluated by comparing the true aircraft trajectory, radar measurements, and Kalman estimates using position errors and RMSE.
+
+### Topics Covered
+
+- 2D aircraft motion simulation
+- Constant-velocity kinematic model
+- Gaussian radar measurement noise
+- State-space representation
+- Linear Kalman Filter
+- State transition and measurement matrices
+- Process and measurement noise covariance
+- Kalman prediction and update equations
+- Kalman Gain
+- Aircraft position and velocity estimation
+- Object-Oriented Programming (OOP)
+- NumPy matrix operations
+- Tracking error analysis and RMSE
+- Aircraft trajectory visualization
+- Automated testing with pytest
+
+### Technologies
+
+- Python
+- NumPy
+- Matplotlib
+- Pytest
+
+[View Radar Aircraft Tracker repository](https://github.com/MateiRinciog/radar-aircraft-tracker)
+
