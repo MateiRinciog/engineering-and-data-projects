@@ -188,3 +188,22 @@ The system applies a constant-velocity motion model, Gaussian measurement noise,
 
 [View Radar Aircraft Tracker repository](https://github.com/MateiRinciog/radar-aircraft-tracker)
 
+---
+
+### Flight Analyzer
+
+A Flask web application for aircraft flight data analysis, developed as an extended version of an earlier Python-based Aircraft Flight Data Analyzer.
+
+The application processes flight measurements, calculates relevant atmospheric and flight parameters, classifies flight phases, generates graphical results, and stores previous analyses in a local database.
+
+Main features include:
+- Air density, speed of sound, Mach number and dynamic pressure calculations
+- Rate of climb calculation
+- Flight phase classification: PARKED, GROUND, CLIMB, CRUISE and DESCENT
+- Flight statistics and graphical visualization
+- SQLite analysis history
+- Automated testing with pytest — 30 tests passed
+
+**Technologies:** Python, Flask, SQLAlchemy, SQLite, NumPy, Matplotlib, HTML, CSS, Bootstrap, pytest
+
+[View Flight Analyzer Repository](https://github.com/MateiRinciog/aircraft-flight-analysis-app)
